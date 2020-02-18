@@ -10,6 +10,6 @@ Just a whole lot of buttons that open floating windows with the actual tools.
  
 ## [YAML Editor](Yaml_editor)
 ## [Diagram](Diagram)
-## [Generator](Generator for simple applications)
+## [Generator for simple applications](Generator)
 
 
