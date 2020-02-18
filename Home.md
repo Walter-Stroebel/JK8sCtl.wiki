@@ -3,6 +3,16 @@ Welcome to my collection of Kubernetes / Docker tools.
 
 This repository should continue to grow and expand with more tools and fixes to the ones already here as I progress in my knowledge and understanding of the wonderful world of Kubernetes.
 
+***
+Quick, shameless, plug for myself: I am an IT (DevOps) engineer with over 30 years of experience, currently specialized in Linux, Java, Kubernetes, Docker, MySQL, Tomcat, Ansible... ok, long list.
+
+I am available for freelance/contractor work or (paid) coaching, presentations and/or lectures.
+
+My tarifs are very reasonable (in the Netherlands). 
+***
+
+
+
 # Menu
 [[menu.png|alt=Menu]]
 
