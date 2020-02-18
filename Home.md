@@ -11,5 +11,11 @@ Just a whole lot of buttons that open floating windows with the actual tools.
 ## [YAML Editor](Yaml_editor)
 ## [Diagram](Diagram)
 ## [Generator for simple applications](Generator)
+## Delete
+Weapon of mass destruction. It shows a tree view of all the objects in your cluster, point and click to delete it. With great power and so on.
+## Debug
+Not for the faint of heart, dumps the entire cluster configuration in a massive tree view. No other function, this is read-only.
+## Load, Save, Reset and Edit config
+Just manages the configuration file for the tool. Nothing exciting here.
 
 
