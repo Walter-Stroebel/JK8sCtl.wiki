@@ -9,3 +9,4 @@ This repository should continue to grow and expand with more tools and fixes to 
 Just a whole lot of buttons that open floating windows with the actual tools.
  
 ## [YAML Editor](Yaml_editor)
+## [Diagram](Diagram)
