@@ -5,6 +5,7 @@ This repository should continue to grow and expand with more tools and fixes to 
 
 # Menu
 [[https://github.com/Walter-Stroebel/JK8sCtl/blob/master/wiki_images/menu.png|alt=Menu]]
+[[menu.png|alt=Menu]]
 
 Just a whole lot of buttons that open floating windows with the actual tools.
  
