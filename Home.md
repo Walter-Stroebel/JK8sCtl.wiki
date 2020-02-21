@@ -17,15 +17,25 @@ My tarifs are very reasonable (in the Netherlands).
 [[menu.png|alt=Menu]]
 
 Just a whole lot of buttons that open floating windows with the actual tools.
+
+Now also looks for and display issues with the cluster. The screenshot is with "Show all conditions" selected, normally the display should be empty.
  
 ## [YAML Editor](Yaml_editor)
 ## [Diagram](Diagram)
 ## [Generator for simple applications](Generator)
-## [Quick node resource view](resources)
+## Resources
+[[resources.png|alt=resources]]
+
+Shows the resources as collected by Kubernetes.
+I find this far from realistic and am looking into better collection techniques.
+Disk usage, for instance, is just computed by adding up all the docker image sizes.
+
 ## Delete
 Weapon of mass destruction. It shows a tree view of all the objects in your cluster, point and click to delete it. With great power and so on.
+
 ## Debug
 Not for the faint of heart, dumps the entire cluster configuration in a massive tree view. No other function, this is read-only.
+
 ## Load, Save, Reset and Edit config
 Just manages the configuration file for the tool. Nothing exciting here.
 
