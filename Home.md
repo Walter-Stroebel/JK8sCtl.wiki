@@ -18,7 +18,9 @@ My tarifs are very reasonable (in the Netherlands).
 
 Just a whole lot of buttons that open floating windows with the actual tools.
 
-Now also looks for and display issues with the cluster. The screenshot is with "Show all conditions" selected, normally the display should be empty.
+Now also looks for and display issues with the cluster. The screenshot is with "Show all conditions" selected, normally the display should be empty unless there is an actual issue. Normally you will only briefly see conditions here when, for instance, scaling a deployment until the cluster resettles.
+
+If conditions **are** showing here and do not go away or keep reappearing, you will probably have to investigate and fix an issue! 
  
 ## [YAML Editor](Yaml_editor)
 ## [Diagram](Diagram)
