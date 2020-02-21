@@ -33,6 +33,8 @@ Disk usage, for instance, is just computed by adding up all the docker image siz
 ## Delete
 Weapon of mass destruction. It shows a tree view of all the objects in your cluster, point and click to delete it. With great power and so on.
 
+As od version 1.3 there is a small bug / inconvience in that the whole application will freeze until a delete action is actually done. That can take up to a minute, I'm looking into an alternative solution.
+
 ## Debug
 Not for the faint of heart, dumps the entire cluster configuration in a massive tree view. No other function, this is read-only.
 
