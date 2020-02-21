@@ -11,5 +11,5 @@ Just a whole lot of buttons that open floating windows with the actual tools.
 ## [YAML Editor](Yaml_editor)
 ## [Diagram](Diagram)
 ## [Generator for simple applications](Generator)
-
+## [Quick node resource view](resources)
 
