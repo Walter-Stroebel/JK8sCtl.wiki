@@ -24,6 +24,16 @@ Sometimes you will briefly see conditions here, when for instance scaling a depl
 
 If conditions **are** showing here and do not go away or keep reappearing, you will probably have to investigate and fix an issue! 
 
+## Cluster menu
+[[menu_cluster.png|alt=cluster menu]]
+### Select
+Allows to pick one of multiple Kubernetes configuration files as well as one of the contexts within that file.
+### [Create application](Generator)
+### Delete
+Weapon of mass destruction. It shows a tree view of all the objects in your cluster, point and click to delete one. With great power and so on...
+### Exit
+Kinda what you'd expect ;)
+
 ## View menu 
 
 ### Debug
@@ -41,12 +51,7 @@ More in-depth analysis tools are under development.
 [[menu_all_cond.png|alt=show all conditions]]
 
 ## [YAML Editor](Yaml_editor)
-## [Generator for simple applications](Generator)
 
-## Delete
-Weapon of mass destruction. It shows a tree view of all the objects in your cluster, point and click to delete it. With great power and so on.
-
-As of version 1.3 there is a small bug / inconvenience in that the whole application will freeze until a delete action is actually done. That can take up to a minute, I'm looking into an alternative solution.
 
 ## Load, Save, Reset and Edit config
 Just manages the configuration file for the tool. Nothing exciting here.
