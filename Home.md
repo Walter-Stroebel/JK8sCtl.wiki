@@ -18,7 +18,7 @@ My tarifs are very reasonable (in the Netherlands).
 
 Just a whole lot of options that open floating windows with the actual tools.
 
-Any issues with the cluster as also displayed here.
+Any issues with the cluster are also displayed here.
 Normally (happy flow) the display area is empty, as shown.
 Sometimes you will briefly see conditions here, when for instance scaling a deployment, until the cluster resettles.
 
@@ -31,15 +31,17 @@ Not for the faint of heart, dumps the entire cluster configuration in a massive 
 ### [Diagram](Diagram)
 ### Resources
 [[resources.png|alt=resources]]
+
+Shows the resources as collected by Kubernetes.
+This is based on the configured **limits** and **requests** specifications.
+Disk usage is just computed by adding up all the docker image sizes.
+
+More in-depth analysis tools are under development.
 ### Show all conditions
 [[menu_all_cond.png|alt=show all conditions]]
 
 ## [YAML Editor](Yaml_editor)
 ## [Generator for simple applications](Generator)
-
-Shows the resources as collected by Kubernetes.
-I find this far from realistic and am looking into better collection techniques.
-Disk usage, for instance, is just computed by adding up all the docker image sizes.
 
 ## Delete
 Weapon of mass destruction. It shows a tree view of all the objects in your cluster, point and click to delete it. With great power and so on.
